@@ -1,2 +1,2 @@
-# Varshitha_git-class
-Varshitha_git class
+# Varshitha_git_Python
+Varshitha_git_python
